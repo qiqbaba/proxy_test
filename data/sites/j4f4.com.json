@@ -12074,4 +12074,19 @@
       "last_verified": 1795566750.9264102
     }
   ]
+}fied": 1795991756.7747438
+    },
+    {
+      "protocol": "socks5",
+      "address": "43.198.78.37:44856",
+      "proxy_url": "socks5://43.198.78.37:44856",
+      "latency_ms": 1026.6,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "j4f4.com"
+      ],
+      "last_verified": 1795991756.7749712
+    }
+  ]
 }
