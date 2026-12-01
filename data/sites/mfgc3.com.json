@@ -12120,4 +12120,31 @@
       "last_verified": 1793828317.3264353
     }
   ]
+}081.8232152
+    },
+    {
+      "protocol": "socks4",
+      "address": "13.245.183.150:8182",
+      "proxy_url": "socks4://13.245.183.150:8182",
+      "latency_ms": 1062.4,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1796107082.5205517
+    },
+    {
+      "protocol": "socks4",
+      "address": "13.245.183.150:9133",
+      "proxy_url": "socks4://13.245.183.150:9133",
+      "latency_ms": 1097.1,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1796107082.534529
+    }
+  ]
 }

@@ -12088,4 +12088,38 @@
       "last_verified": 1795992289.131273
     }
   ]
+}.246.160:38117",
+      "latency_ms": 5000.2,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "pms.532862.xyz"
+      ],
+      "last_verified": 1796106112.902392
+    },
+    {
+      "protocol": "socks5",
+      "address": "91.122.216.160:10888",
+      "proxy_url": "socks5://91.122.216.160:10888",
+      "latency_ms": 2841.8,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "pms.532862.xyz"
+      ],
+      "last_verified": 1796106393.8806276
+    },
+    {
+      "protocol": "socks5",
+      "address": "98.81.204.137:59342",
+      "proxy_url": "socks5://98.81.204.137:59342",
+      "latency_ms": 350.0,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "pms.532862.xyz"
+      ],
+      "last_verified": 1796106448.4157915
+    }
+  ]
 }
