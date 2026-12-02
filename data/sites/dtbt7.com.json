@@ -12077,4 +12077,38 @@
       "last_verified": 1796106457.641518
     }
   ]
+}88.168.99:27670",
+      "latency_ms": 125.2,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "dtbt7.com"
+      ],
+      "last_verified": 1796220643.1255019
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.188.168.99:33043",
+      "proxy_url": "socks4://18.188.168.99:33043",
+      "latency_ms": 106.5,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "dtbt7.com"
+      ],
+      "last_verified": 1796220643.1321805
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.188.168.99:731",
+      "proxy_url": "socks4://18.188.168.99:731",
+      "latency_ms": 114.3,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "dtbt7.com"
+      ],
+      "last_verified": 1796220643.1325514
+    }
+  ]
 }
