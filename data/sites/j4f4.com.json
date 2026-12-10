@@ -12074,4 +12074,26 @@
       "last_verified": 1796706937.1402378
     }
   ]
+}l": "socks4://18.222.231.188:27161",
+      "latency_ms": 979.4,
+      "score": 1,
+      "source": "speedx_socks4",
+      "valid_targets": [
+        "j4f4.com"
+      ],
+      "last_verified": 1796883989.7861428
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.231.214.206:15541",
+      "proxy_url": "socks4://18.231.214.206:15541",
+      "latency_ms": 1592.2,
+      "score": 1,
+      "source": "speedx_socks4",
+      "valid_targets": [
+        "j4f4.com"
+      ],
+      "last_verified": 1796883989.8196406
+    }
+  ]
 }
