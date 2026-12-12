@@ -12072,4 +12072,143 @@
       "last_verified": 1796974330.654112
     }
   ]
+}cks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062587.6472964
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.246.3:18189",
+      "proxy_url": "socks5://35.43.246.3:18189",
+      "latency_ms": 819.4,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062587.6759942
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.85.195:5059",
+      "proxy_url": "socks5://35.43.85.195:5059",
+      "latency_ms": 836.3,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062587.822255
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.85.195:9090",
+      "proxy_url": "socks5://35.43.85.195:9090",
+      "latency_ms": 780.7,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062587.8239326
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.85.195:39650",
+      "proxy_url": "socks5://35.43.85.195:39650",
+      "latency_ms": 846.3,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062587.8256166
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.85.195:31427",
+      "proxy_url": "socks5://35.43.85.195:31427",
+      "latency_ms": 1352.9,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062588.2472975
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.85.195:11143",
+      "proxy_url": "socks5://35.43.85.195:11143",
+      "latency_ms": 1369.3,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062588.2511806
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.246.3:14875",
+      "proxy_url": "socks5://35.43.246.3:14875",
+      "latency_ms": 1436.5,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062588.2751148
+    },
+    {
+      "protocol": "socks5",
+      "address": "35.43.246.3:11079",
+      "proxy_url": "socks5://35.43.246.3:11079",
+      "latency_ms": 1544.5,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062588.3799312
+    },
+    {
+      "protocol": "socks5",
+      "address": "39.106.165.196:1080",
+      "proxy_url": "socks5://39.106.165.196:1080",
+      "latency_ms": 1675.4,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062722.5323596
+    },
+    {
+      "protocol": "socks5",
+      "address": "39.106.170.168:1080",
+      "proxy_url": "socks5://39.106.170.168:1080",
+      "latency_ms": 1718.8,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062722.6776462
+    },
+    {
+      "protocol": "socks5",
+      "address": "40.177.104.199:22203",
+      "proxy_url": "socks5://40.177.104.199:22203",
+      "latency_ms": 319.3,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797062727.0934045
+    }
+  ]
 }
