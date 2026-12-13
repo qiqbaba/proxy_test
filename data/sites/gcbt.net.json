@@ -12188,4 +12188,15 @@
       "last_verified": 1793832137.6775978
     }
   ]
+}:13880",
+      "proxy_url": "socks4://43.198.78.37:13880",
+      "latency_ms": 623.9,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "gcbt.net"
+      ],
+      "last_verified": 1797147073.2442281
+    }
+  ]
 }

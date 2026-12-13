@@ -12211,4 +12211,26 @@
       "last_verified": 1797062727.0934045
     }
   ]
+}roxy_url": "socks5://43.207.113.167:57356",
+      "latency_ms": 548.7,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797143329.4852931
+    },
+    {
+      "protocol": "socks5",
+      "address": "43.207.113.167:28080",
+      "proxy_url": "socks5://43.207.113.167:28080",
+      "latency_ms": 1798.9,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1797143330.7019272
+    }
+  ]
 }
