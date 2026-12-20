@@ -12062,4 +12062,38 @@
       "last_verified": 1797461369.7240796
     }
   ]
+}18.142.95.213:1046",
+      "latency_ms": 2157.1,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797794988.3330772
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.142.95.213:11671",
+      "proxy_url": "socks5://18.142.95.213:11671",
+      "latency_ms": 2177.9,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797794988.3331974
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.142.95.213:1140",
+      "proxy_url": "socks5://18.142.95.213:1140",
+      "latency_ms": 2137.9,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797794988.3341944
+    }
+  ]
 }

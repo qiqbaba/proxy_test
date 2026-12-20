@@ -12039,4 +12039,97 @@
       "last_verified": 1797536289.3363962
     }
   ]
+}tency_ms": 127.5,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795018.9346201
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.231.188:1160",
+      "proxy_url": "socks5://18.222.231.188:1160",
+      "latency_ms": 133.2,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795018.9504576
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.231.188:11353",
+      "proxy_url": "socks5://18.222.231.188:11353",
+      "latency_ms": 136.7,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795018.9648638
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.231.188:1011",
+      "proxy_url": "socks5://18.222.231.188:1011",
+      "latency_ms": 137.2,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795018.9709773
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.231.188:10405",
+      "proxy_url": "socks5://18.222.231.188:10405",
+      "latency_ms": 141.2,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795018.9746635
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.231.188:10905",
+      "proxy_url": "socks5://18.222.231.188:10905",
+      "latency_ms": 141.9,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795018.9995425
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.28.236:10283",
+      "proxy_url": "socks5://18.222.28.236:10283",
+      "latency_ms": 141.3,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795019.351951
+    },
+    {
+      "protocol": "socks5",
+      "address": "18.222.28.236:10000",
+      "proxy_url": "socks5://18.222.28.236:10000",
+      "latency_ms": 127.0,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "u3c3.com"
+      ],
+      "last_verified": 1797795019.4074793
+    }
+  ]
 }
