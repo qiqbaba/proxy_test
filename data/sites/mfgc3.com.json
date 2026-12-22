@@ -12096,4 +12096,14 @@
       "last_verified": 1797794988.3341944
     }
   ]
+}y_url": "socks4://78.12.246.160:21900",
+      "latency_ms": 1282.4,
+      "score": 1,
+      "source": "speedx_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797895723.189403
+    }
+  ]
 }

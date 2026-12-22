@@ -1804,17 +1804,17 @@
       "address": "193.176.84.20:9002",
       "proxy_url": "https://193.176.84.20:9002",
       "latency_ms": 1199.8,
-      "score": 1,
-      "source": "zloi_https",
-      "valid_targets": [
-        "thbt8.com"
-      ],
-      "last_verified": 1796974274.059536
+      "65
     },
     {
       "protocol": "https",
-      "address": "162.244.227.36:443",
-      "proxy_url": "https://162.244.227.36:443",
+      "address": "38.28.193.129:443",
+      "proxy_url": "https://38.28.193.129:443",
+      "latency_ms": 1180.8,
+      "score": 1,
+      "source": "zloi_https",
+      "valid_targets": [
+        "thbt862.244.227.36:443",
       "latency_ms": 488.1,
       "score": 1,
       "source": "zloi_https",
