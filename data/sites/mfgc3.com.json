@@ -12106,4 +12106,58 @@
       "last_verified": 1797895723.189403
     }
   ]
+}     "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797974333.2055237
+    },
+    {
+      "protocol": "socks5",
+      "address": "43.207.113.167:14569",
+      "proxy_url": "socks5://43.207.113.167:14569",
+      "latency_ms": 883.2,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797974333.2057633
+    },
+    {
+      "protocol": "socks5",
+      "address": "43.207.113.167:13294",
+      "proxy_url": "socks5://43.207.113.167:13294",
+      "latency_ms": 877.7,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797974333.2058988
+    },
+    {
+      "protocol": "socks5",
+      "address": "43.207.113.167:13546",
+      "proxy_url": "socks5://43.207.113.167:13546",
+      "latency_ms": 2166.1,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797974334.4688704
+    },
+    {
+      "protocol": "socks5",
+      "address": "43.207.113.167:13896",
+      "proxy_url": "socks5://43.207.113.167:13896",
+      "latency_ms": 2307.5,
+      "score": 1,
+      "source": "gfpcom_socks5",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1797974334.596884
+    }
+  ]
 }

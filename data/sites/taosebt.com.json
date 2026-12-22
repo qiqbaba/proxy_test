@@ -292,61 +292,62 @@
     },
     {
       "protocol": "socks4",
-      "address": "98.170.57.231:4145",
-      "proxy_url": "socks4://98.170.57.231:4145",
-      "latency_ms": 854.4,
+      "addre",
+      "proxy_url": "socks4://184.178.172.5:15303",
+      "latency_ms": 838.9,
       "score": 2,
       "source": "speedx_socks4",
       "valid_targets": [
         "www.xxread.net",
         "taosebt.com"
       ],
-      "last_verified": 1797405550.0711265
+      "last_verified": 1797972258.5217314
     },
     {
       "protocol": "socks4",
-      "address": "24.249.199.4:4145",
-      "proxy_url": "socks4://24.249.199.4:4145",
-      "latency_ms": 838.7,
+      "address": "174.77.111.196:4145",
+      "proxy_url": "socks4://174.77.111.196:4145",
+      "latency_ms": 845.9,
+      "score": 2,
+      "source": "speedx_socks4",
+      "valid_targets": [
+        "www.xxread.net",
+        "taosebt.com"
+      ],
+      "last_verified": 1797972258.52805
+    },
+    {
+      "protocol": "socks4",
+      "address": "184.181.217.201:4145",
+      "proxy_url": "socks4://184.181.217.201:4145",
+      "latency_ms": 840.8,
       "score": 2,
       "source": "proxyscrape_socks4",
       "valid_targets": [
         "www.xxread.net",
         "taosebt.com"
       ],
-      "last_verified": 1797405550.0714142
+      "last_verified": 1797972258.5310256
     },
     {
       "protocol": "socks5",
-      "address": "74.119.144.60:4145",
-      "proxy_url": "socks5://74.119.144.60:4145",
-      "latency_ms": 804.8,
+      "address": "192.111.129.145:16894",
+      "proxy_url": "socks5://192.111.129.145:16894",
+      "latency_ms": 789.3,
       "score": 2,
-      "source": "speedx_socks5",
+      "source": "proxyscrape_socks5",
       "valid_targets": [
         "www.xxread.net",
         "taosebt.com"
       ],
-      "last_verified": 1797405550.0758693
+      "last_verified": 1797972258.5412548
     },
     {
       "protocol": "socks4",
       "address": "98.178.72.21:10919",
       "proxy_url": "socks4://98.178.72.21:10919",
-      "latency_ms": 876.0,
-      "score": 2,
-      "source": "proxyscrape_socks4",
-      "valid_targets": [
-        "www.xxread.net",
-        "taosebt.com"
-      ],
-      "last_verified": 1797405550.077954
-    },
-    {
-      "protocol": "socks4",
-      "address": "184.178.172.5:15303",
-      "proxy_url": "socks4://184.178.172.5:15303",
-      "latency_ms": 884.5,
+      "latency_ms": 856.8,
+      "s.5,
       "score": 2,
       "source": "speedx_socks4",
       "valid_targets": [
