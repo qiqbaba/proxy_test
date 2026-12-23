@@ -12096,4 +12096,22 @@
       "last_verified": 1796883989.8196406
     }
   ]
+}s": [
+        "j4f4.com"
+      ],
+      "last_verified": 1798062213.9642563
+    },
+    {
+      "protocol": "socks4",
+      "address": "13.209.65.136:10800",
+      "proxy_url": "socks4://13.209.65.136:10800",
+      "latency_ms": 2225.4,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "j4f4.com"
+      ],
+      "last_verified": 1798062214.3934472
+    }
+  ]
 }

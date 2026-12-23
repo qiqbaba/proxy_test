@@ -12129,4 +12129,13 @@
       "last_verified": 1796784432.3832085
     }
   ]
+}   "latency_ms": 4102.0,
+      "score": 1,
+      "source": "proxifly_all",
+      "valid_targets": [
+        "seju.life"
+      ],
+      "last_verified": 1798065406.1795301
+    }
+  ]
 }

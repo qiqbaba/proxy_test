@@ -12119,4 +12119,23 @@
       "last_verified": 1797143330.1452153
     }
   ]
+}rce": "gfpcom_socks4",
+      "valid_targets": [
+        "pms.532862.xyz"
+      ],
+      "last_verified": 1798063822.500623
+    },
+    {
+      "protocol": "socks4",
+      "address": "35.43.246.3:10489",
+      "proxy_url": "socks4://35.43.246.3:10489",
+      "latency_ms": 970.4,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "pms.532862.xyz"
+      ],
+      "last_verified": 1798063822.501171
+    }
+  ]
 }
