@@ -12041,4 +12041,31 @@
       "last_verified": 1798317775.4055245
     }
   ]
+}ed": 1798757447.326861
+    },
+    {
+      "protocol": "socks4",
+      "address": "16.51.53.116:11191",
+      "proxy_url": "socks4://16.51.53.116:11191",
+      "latency_ms": 1080.3,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798757447.3269808
+    },
+    {
+      "protocol": "socks4",
+      "address": "16.51.53.116:10489",
+      "proxy_url": "socks4://16.51.53.116:10489",
+      "latency_ms": 1095.1,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798757447.3274486
+    }
+  ]
 }
