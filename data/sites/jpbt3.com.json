@@ -12087,4 +12087,28 @@
       "last_verified": 1792954956.772938
     }
   ]
+}"protocol": "socks4",
+      "address": "40.192.70.191:10808",
+      "proxy_url": "socks4://40.192.70.191:10808",
+      "latency_ms": 1046.8,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "jpbt3.com"
+      ],
+      "last_verified": 1798846224.0378654
+    },
+    {
+      "protocol": "socks4",
+      "address": "40.192.70.191:11113",
+      "proxy_url": "socks4://40.192.70.191:11113",
+      "latency_ms": 1062.9,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "jpbt3.com"
+      ],
+      "last_verified": 1798846224.0381086
+    }
+  ]
 }

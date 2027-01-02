@@ -12068,4 +12068,72 @@
       "last_verified": 1798757447.3274486
     }
   ]
+}: 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798846238.0798535
+    },
+    {
+      "protocol": "socks4",
+      "address": "40.177.104.199:12505",
+      "proxy_url": "socks4://40.177.104.199:12505",
+      "latency_ms": 2783.5,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798846238.079983
+    },
+    {
+      "protocol": "socks4",
+      "address": "40.177.104.199:12032",
+      "proxy_url": "socks4://40.177.104.199:12032",
+      "latency_ms": 2761.9,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798846238.0822704
+    },
+    {
+      "protocol": "socks4",
+      "address": "40.192.70.191:1088",
+      "proxy_url": "socks4://40.192.70.191:1088",
+      "latency_ms": 1804.0,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798846239.4182258
+    },
+    {
+      "protocol": "socks4",
+      "address": "40.192.70.191:10813",
+      "proxy_url": "socks4://40.192.70.191:10813",
+      "latency_ms": 1932.7,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798846239.5280085
+    },
+    {
+      "protocol": "socks4",
+      "address": "40.192.70.191:11182",
+      "proxy_url": "socks4://40.192.70.191:11182",
+      "latency_ms": 1922.9,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "ypb.295282.xyz"
+      ],
+      "last_verified": 1798846239.6420383
+    }
+  ]
 }

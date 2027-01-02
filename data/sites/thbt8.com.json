@@ -12071,4 +12071,34 @@
       "last_verified": 1798669484.0253794
     }
   ]
+}ets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1798846275.0457013
+    },
+    {
+      "protocol": "socks4",
+      "address": "43.213.46.8:20021",
+      "proxy_url": "socks4://43.213.46.8:20021",
+      "latency_ms": 665.7,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1798846275.0457697
+    },
+    {
+      "protocol": "socks4",
+      "address": "43.213.27.38:10707",
+      "proxy_url": "socks4://43.213.27.38:10707",
+      "latency_ms": 1869.2,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "thbt8.com"
+      ],
+      "last_verified": 1798846275.5376732
+    }
+  ]
 }

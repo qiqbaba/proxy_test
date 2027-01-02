@@ -12063,4 +12063,82 @@
       "last_verified": 1797974334.596884
     }
   ]
+}"valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798844995.6721754
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.144.86.139:17424",
+      "proxy_url": "socks4://18.144.86.139:17424",
+      "latency_ms": 1966.7,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798845204.298472
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.144.86.139:22861",
+      "proxy_url": "socks4://18.144.86.139:22861",
+      "latency_ms": 1970.2,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798845204.2987065
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.144.86.139:13532",
+      "proxy_url": "socks4://18.144.86.139:13532",
+      "latency_ms": 1970.1,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798845204.2987585
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.144.86.139:2020",
+      "proxy_url": "socks4://18.144.86.139:2020",
+      "latency_ms": 1930.4,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798845204.3006775
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.144.86.139:15190",
+      "proxy_url": "socks4://18.144.86.139:15190",
+      "latency_ms": 1963.9,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798845204.3007312
+    },
+    {
+      "protocol": "socks4",
+      "address": "18.144.86.139:12767",
+      "proxy_url": "socks4://18.144.86.139:12767",
+      "latency_ms": 1932.3,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "mfgc3.com"
+      ],
+      "last_verified": 1798845204.3011427
+    }
+  ]
 }

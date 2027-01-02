@@ -12067,4 +12067,86 @@
       "last_verified": 1798757136.0928023
     }
   ]
+}oxy_url": "socks4://3.134.245.77:2417",
+      "latency_ms": 5455.9,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798845995.8157287
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.134.245.77:41259",
+      "proxy_url": "socks4://3.134.245.77:41259",
+      "latency_ms": 5451.2,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798845995.820965
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.21.156.147:35048",
+      "proxy_url": "socks4://3.21.156.147:35048",
+      "latency_ms": 4455.4,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798845997.0357423
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.21.156.147:50224",
+      "proxy_url": "socks4://3.21.156.147:50224",
+      "latency_ms": 4444.1,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798845997.0359173
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.26.199.107:10167",
+      "proxy_url": "socks4://3.26.199.107:10167",
+      "latency_ms": 1072.3,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798846000.0503938
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.26.199.107:10800",
+      "proxy_url": "socks4://3.26.199.107:10800",
+      "latency_ms": 1097.7,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798846000.0506096
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.26.199.107:10835",
+      "proxy_url": "socks4://3.26.199.107:10835",
+      "latency_ms": 3739.0,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "taosebt.com"
+      ],
+      "last_verified": 1798846002.7011738
+    }
+  ]
 }

@@ -12141,4 +12141,15 @@
       "last_verified": 1796883995.8070288
     }
   ]
+}11383",
+      "proxy_url": "socks4://18.231.214.206:11383",
+      "latency_ms": 3374.3,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "dtbt7.com"
+      ],
+      "last_verified": 1798845318.9924045
+    }
+  ]
 }

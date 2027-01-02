@@ -12119,4 +12119,26 @@
       "last_verified": 1798062214.3934472
     }
   ]
+}4://3.26.199.107:10440",
+      "latency_ms": 1635.7,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "j4f4.com"
+      ],
+      "last_verified": 1798845682.6931238
+    },
+    {
+      "protocol": "socks4",
+      "address": "3.26.199.107:10167",
+      "proxy_url": "socks4://3.26.199.107:10167",
+      "latency_ms": 1607.8,
+      "score": 1,
+      "source": "gfpcom_socks4",
+      "valid_targets": [
+        "j4f4.com"
+      ],
+      "last_verified": 1798845682.693343
+    }
+  ]
 }
